@@ -1,0 +1,94 @@
+
+<form [formGroup]="mainForm" class="wrapper">
+
+        <div class="top-bar">
+            <button type="button" class="add-btn" (click)="addForm()">+ Add Form</button>
+              </div>
+
+                <div formArrayName="formsArray">
+
+                    <div *ngFor="let group of formsArray.controls; let i = index"
+                             [formGroupName]="i"
+                                      class="form-card">
+
+                                            <h3>Forms</h3>
+
+                                                  <input formControlName="firstName" placeholder="First Name*">
+                                                        <input formControlName="lastName" placeholder="Last Name*">
+                                                              <input type="date" formControlName="dob">
+
+                                                                    <input formControlName="email" placeholder="Email*">
+                                                                          <input formControlName="mobile" placeholder="Mobile*">
+
+                                                                                <textarea formControlName="address" placeholder="Address*"></textarea>
+
+                                                                                      <input formControlName="pincode" placeholder="PinCode*">
+
+                                                                                            <select formControlName="course">
+                                                                                                    <option value="">Your Course*</option>
+                                                                                                            <option value="java">Java</option>
+                                                                                                                    <option value="react">React</option>
+                                                                                                                            <option value="angular">Angular</option>
+                                                                                                                                  </select>
+
+                                                                                                                                        <label>Skills*</label>
+                                                                                                                                              <div formGroupName="skills" class="skills-box">
+                                                                                                                                                      <label><input type="checkbox" formControlName="java"> Java</label>
+                                                                                                                                                              <label><input type="checkbox" formControlName="react"> React</label>
+                                                                                                                                                                      <label><input type="checkbox" formControlName="angular"> Angular</label>
+                                                                                                                                                                            </div>
+
+                                                                                                                                                                                  <button type="button"
+                                                                                                                                                                                                *ngIf="formsArray.length > 1"
+                                                                                                                                                                                                              class="remove-btn"
+                                                                                                                                                                                                                            (click)="removeForm(i)">
+                                                                                                                                                                                                                                    Remove Form
+                                                                                                                                                                                                                                          </button>
+
+                                                                                                                                                                                                                                              </div>
+
+                                                                                                                                                                                                                                                </div>
+
+                                                                                                                                                                                                                                                  <div class="submit-area">
+                                                                                                                                                                                                                                                      <button type="button" class="submit-btn" (click)="submit()">Submit</button>
+                                                                                                                                                                                                                                                        </div>
+
+                                                                                                                                                                                                                                                        </form>
+                                                                                                                                                                                                                                                        
+
+
+
+
+
+                                                                                                  <!-- Date of Birth -->
+
+                                                                                                                            <!-- Email -->
+                                                                                                                        
+
+                                                                                                                                                      <!-- Mobile -->
+                                                                                                                                                      
+                              
+
+                                                                                                                                                                                <!-- Address -->
+                                                                                                                                                                  
+                                                                                                                              
+
+                                                                                                                                                                                                          <!-- Pin Code -->
+                                                                                                                                                                        
+
+                                                                                                                                                                                                                                    <!-- Course Dropdown -->
+                                                                                                                                                                                                                                                                                                  
+                                                                                                                                                                                                                                                                                          
+
+                                                                                                                                                                                                                                                                                                              <!-- Skills -->
+                                                                                                                                                                                                                                                                                                                                                
+
+                                                                                                                                                                                                                                                                                                                                                              <!-- Remove Button -->
+                                                                                                                                                                                                                                                                                                                                                                            
+                                                                                                                                                                                                                                                                                                                                                            
+
+                                                                                                                                                                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                                                                                                                  
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                
